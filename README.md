@@ -1,5 +1,9 @@
 # Préambuléo
 
+[![Vidéo de présentation de Préambuléo (1 min 44) : clique pour la regarder](docs/video/apercu.jpg)](site/public/presentation.mp4)
+
+▶ **[Regarder la vidéo de présentation](site/public/presentation.mp4)** (1 min 44, 1080p, la vraie application en action)
+
 Pré-consultation sur tablette pour les professionnels de santé : le patient répond en salle d'attente aux questions choisies par le praticien, qui lit une synthèse factuelle au début de la consultation.
 
 **Règle de conception non négociable :** l'outil recueille et met en forme ce que le patient déclare. Il ne pose aucun diagnostic, ne calcule aucun score et ne suggère aucun examen ni traitement. Toute fonction qui franchirait cette limite ferait de l'outil un dispositif médical.
